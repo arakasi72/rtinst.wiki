@@ -17,7 +17,7 @@ Services that will be installed and configured are
 	3. rutorrent
 	4. Nginx (webserver)
 	5. autodl-irssi
-	6. webmin (optional see section 3.7 below)
+	6. webmin (optional see section 3.7 in Guide section)
 
 
 For complete installation guide go to: [Guide](https://github.com/arakasi72/rtinst/wiki/Guide)
