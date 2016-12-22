@@ -19,3 +19,5 @@ Services that will be installed and configured are
 	5. autodl-irssi
 	6. webmin (optional see section 3.7 below)
 
+
+For complete installation guide go to /Guide
