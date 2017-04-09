@@ -1,7 +1,7 @@
 ### rtinst
 	
 ======
-####1. Introduction
+#### 1. Introduction
 Seedbox installation
 
 It has been tested with clean installs of: 
@@ -27,7 +27,7 @@ It takes about 10 minutes to run, depending on your server setup.
 
 After you have run the script and everything is working, I suggest a reboot, the script does not automate this reboot, you need to do it manually using the reboot command.
 
-####[2. Main Script](https://github.com/arakasi72/rtinst/blob/master/rtinst.sh)
+#### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/rtinst.sh)
 
 Run the script from root, or if you have a sudo user already set up you can run it from there. If for some reason it is interrupted you can run it again to completion. Running the script multiple times will not cause any problems.
 
@@ -68,7 +68,7 @@ To access that information just use the following command
 
 	cat ~/rtinst.info
 
-####3. Admin Scripts
+#### 3. Admin Scripts
 
 A number of additional scripts will be installed that carry out a variety of useful functions. These will be installed by the main script. So you don't need to remember all the script names you can run rtadmin which will, present a menu to launch the other scripts listed in this section. 
 
@@ -81,14 +81,14 @@ If you get an error run the following, you will only need to this once, and subs
 	
 All the scripts are downloaded to /usr/local/bin
 
-######[3.1 rtgetscripts](https://github.com/arakasi72/rtinst/blob/master/scripts/rtgetscripts)
+###### [3.1 rtgetscripts](https://github.com/arakasi72/rtinst/blob/master/scripts/rtgetscripts)
 
 This will install update all the rtinst scripts making sure you have the latest versions:
 
 	sudo rtgetscripts
 
 
-######[3.2 rtadduser](https://github.com/arakasi72/rtinst/blob/master/scripts/rtadduser)
+###### [3.2 rtadduser](https://github.com/arakasi72/rtinst/blob/master/scripts/rtadduser)
 
 This will add new users. Ensuring there are no conflicts with the existing user ports. You can use it to create brand new users, or reset the config on existing users. If you use it on an existing user, you will NOT lose any torrents, files, of autodl-filters. It will just reset the ports used.
 To run this:
@@ -96,7 +96,7 @@ To run this:
 	sudo rtadduser
 and enter the information asked for.
 
-######[3.3 rtremove](https://github.com/arakasi72/rtinst/blob/master/scripts/rtremove)
+###### [3.3 rtremove](https://github.com/arakasi72/rtinst/blob/master/scripts/rtremove)
 
 WARNING: This will completely remove a user wiping all their config and data, and removing them from the system.
 To run this:
@@ -105,7 +105,7 @@ To run this:
 
 and enter the user name when asked
 
-######[3.4 rtdload](https://github.com/arakasi72/rtinst/blob/master/scripts/rtdload)
+###### [3.4 rtdload](https://github.com/arakasi72/rtinst/blob/master/scripts/rtdload)
 
 This script will enable or disable https download
 
@@ -117,13 +117,13 @@ It will tell you the current status, and ask if you want to change it.
 
 If enabled you can access at https://SERVER_IP/download/user_name
 
-######[3.5 rtupdate](https://github.com/arakasi72/rtinst/blob/master/scripts/rtupdate)
+###### [3.5 rtupdate](https://github.com/arakasi72/rtinst/blob/master/scripts/rtupdate)
 
 This script can upgrade, (or downgrade), the libtorrent/rtorrent version installed. To run this:
 
 	sudo rtupdate
 
-######[3.6 rutupgrade](https://github.com/arakasi72/rtinst/blob/master/scripts/rutupgrade)
+###### [3.6 rutupgrade](https://github.com/arakasi72/rtinst/blob/master/scripts/rutupgrade)
 
 This script upgrades Rutorrent. It retains all your config and settings, as well as providing a rollback capability.
 
@@ -131,25 +131,25 @@ To run this:
 
 	sudo rutupgrade
 
-######[3.7 rtwebmin](https://github.com/arakasi72/rtinst/blob/master/scripts/rtwebmin)
+###### [3.7 rtwebmin](https://github.com/arakasi72/rtinst/blob/master/scripts/rtwebmin)
 
 This will install webmin, (if not already installed), and configure nginx as a reverse proxy allowing you to access webmin using https://SERVER-IP/webmin
 To run this:
 
 	sudo rtwebmin
 
-####4. User Scripts
+#### 4. User Scripts
 
 The scripts in this section can be run by any user other than root. They cannot be run by root as they are not applicable to root.
 
-######[4.1 rtpass](https://github.com/arakasi72/rtinst/blob/master/scripts/rtpass)
+###### [4.1 rtpass](https://github.com/arakasi72/rtinst/blob/master/scripts/rtpass)
 
 This will allow user to change their rutorrent password.
 to run this:
 
 	rtpass
 
-######[4.2 rt](https://github.com/arakasi72/rtinst/blob/master/scripts/rt)
+###### [4.2 rt](https://github.com/arakasi72/rtinst/blob/master/scripts/rt)
 
 This script can stop, start, or restart rtorrent or irssi. Use the arguments stop start or restart, with no arguments it will tell tell you if rtorrent is running or not
 
