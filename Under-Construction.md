@@ -12,16 +12,13 @@ If you use Chrome and your existing certificate no longer works this is due to c
 ## 2. Generating a new certificate
 You may need to generate a new certificate, if your existing certificate expires (takes 10 years to expire, so unlikely), or other factors like the updates to Chrome v. 58 make it necessary.
 
-Check config file exists:
-
+Check config file exists: 
 `ls /etc/ssl/ruweb.cnf`
 
-If it does not then create it:
-
+If it does not then create it: 
 `sudo cp /etc/ssl/openssl.cnf /etc/ssl/ruweb.cnf`
 
-open it for editing:
-
+open it for editing: 
 `sudo nano /etc/ssl/ruweb.cnf`
 
 and add the following to the end of the file, use your servers IP address:
