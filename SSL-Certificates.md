@@ -68,3 +68,19 @@ Click on the view certificate button, and select the details tab, you should see
 
 click copy to file, click next and select Base-64 option
 ![](http://i.imgur.com/g5tAZrO.png)
+
+Save the certificate to a file
+
+Now we have the certificate saved to a file we need to import it into the Chrome certificate store.
+
+Click on the 3-dot settings, and select settings from the menu, at the bottom, click on show advanced settings, and under HTTPS/SSL click on "Manage certificates..."
+
+Click on the "Trusted Root Certifications Authorities" tab
+![](http://i.imgur.com/AkMYEFl.png)
+
+Click on import, and select the certificate file we created earlier. Select place all certificates in the following store
+![](http://i.imgur.com/lOBPAAe.png)
+
+Then finish and accept the certificate.
+
+Restart chrome, and you should now be able to load your server web pages, and see the nice green secure lock.
