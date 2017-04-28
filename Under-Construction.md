@@ -40,15 +40,15 @@ Finally generate the certificate using the following command, substitute in your
 ## 3. Adding additional IP addresses and/or domains
 For additional IP addresses or domains, follow the instructions in the previous section, but when editing /etc/ssl/ruweb.cnf add in the additional addresses to the [ alt_names ] section:
 
-    '[ alt_names ]`
+    '[ alt_names ]
 
-    `IP.1 = 123.123.123.123`
+    IP.1 = 123.123.123.123
 
-    `IP.2 = 124.124.124.124`
+    IP.2 = 124.124.124.124
 
-    `DNS.1 = example.com`
+    DNS.1 = example.com
 
-    `DNS.2 = moreexample.com`
+    DNS.2 = moreexample.com
 
-    `DNS.3 = www.example.com`
+    DNS.3 = www.example.com'
 
