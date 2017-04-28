@@ -56,4 +56,4 @@ For additional IP addresses or domains, follow the instructions in the previous 
 
 ## 4. Importing certificate into Chrome
 UNDER CONSTRUCTION
-![](http://imgur.com/a/cHFk6)
+![](http://imgur.com/l8B7VEb)
