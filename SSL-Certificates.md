@@ -55,5 +55,10 @@ For additional IP addresses or domains, follow the instructions in the previous 
 
 
 ## 4. Importing certificate into Chrome
-UNDER CONSTRUCTION
+
+Load the rutorrent web page and you will see something like the following, show advanced if it is hidden, and proceed to the page.
+
 ![](http://i.imgur.com/NNY5MeR.png)
+
+Once you proceed your rutorrent window should open
+![](http://i.imgur.com/nD9Pg4b.png)
