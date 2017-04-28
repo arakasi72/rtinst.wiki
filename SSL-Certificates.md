@@ -1,8 +1,8 @@
 ## Page Contents
-1. Introduction
-2. Generating a new certificate
-3. Adding additional IP addresses and/or domains
-4. Importing certificate into Chrome
+1. [Introduction](https://github.com/arakasi72/rtinst/wiki/SSL-Certificates#1-introduction)
+2. [Generating a new certificate](https://github.com/arakasi72/rtinst/wiki/SSL-Certificates#2-generating-a-new-certificate)
+3. [Adding additional IP addresses and/or domains](https://github.com/arakasi72/rtinst/wiki/SSL-Certificates#3-adding-additional-ip-addresses-andor-domains)
+4. [Importing certificate into Chrome](https://github.com/arakasi72/rtinst/wiki/SSL-Certificates#4-importing-certificate-into-chrome)
 
 
 ## 1. Introduction
