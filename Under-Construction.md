@@ -36,3 +36,18 @@ Finally generate the certificate using the following command, substitute in your
 
 `sudo openssl req -x509 -nodes -days 3650 -subj /CN=123.123.123.123 -config /etc/ssl/ruweb.cnf -newkey rsa:2048 -keyout /etc/ssl/ruweb.key -out /etc/ssl/ruweb.crt`
 
+
+## 3. Adding additional IP addresses and/or domains
+For additional IP addresses or domains, follow the instructions in the previous section, but when editing /etc/ssl/ruweb.cnf add in the additional addresses to the [ alt_names ] section:
+
+`[ alt_names ]`
+
+`IP.1 = 123.123.123.123`
+
+`IP.2 = 124.124.124.124`
+
+`DNS.1 = example.com`
+
+`DNS.2 = moreexample.com`
+
+`DNS.3 = www.example.com`
