@@ -79,6 +79,7 @@ Click on the "Trusted Root Certifications Authorities" tab
 ![](http://i.imgur.com/AkMYEFl.png)
 
 Click on import, and select the certificate file we created earlier. Select place all certificates in the following store
+
 ![](http://i.imgur.com/lOBPAAe.png)
 
 Then finish and accept the certificate.
