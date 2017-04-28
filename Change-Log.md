@@ -1,6 +1,8 @@
 28/04/17 - updated how self signed certificates are generated, following changes in chrome. See here for more info on the changes: https://www.reddit.com/r/sysadmin/comments/677hep/chrome_58_not_supporting_self_signed_certificates
 
-SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate 
+SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate
+
+For more info on SSL certificates and how to generate them, and import them into chrome go to the new wiki page: https://github.com/arakasi72/rtinst/wiki/SSL-Certificates 
 
 -----------------------------------------------------------------------------
 21/04/17 - Script now works with Ubuntu 17
