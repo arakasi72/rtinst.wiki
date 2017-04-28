@@ -52,3 +52,6 @@ For additional IP addresses or domains, follow the instructions in the previous 
 
     DNS.3 = www.example.com
 
+
+## 4. Importing certificate into Chrome
+UNDER CONSTRUCTION
