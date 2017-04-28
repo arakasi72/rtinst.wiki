@@ -23,13 +23,13 @@ open it for editing:
 
 and add the following to the end of the file, use your servers IP address:
 
-`[ v3_ca ]`
+    [ v3_ca ]
 
-`subjectAltName = @alt_names`
+    subjectAltName = @alt_names
 
-`[ alt_names ]`
+    [ alt_names ]
 
-`IP.1 = 123.123.123.123`
+    IP.1 = 123.123.123.123
 
 
 Finally generate the certificate using the following command, substitute in your servers IP address:
