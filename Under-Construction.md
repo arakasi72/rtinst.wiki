@@ -22,7 +22,9 @@ open it for editing:
 
 and add the following to the end of the file, use your servers IP address:
 `[ v3_ca ]`
+
 `subjectAltName = @alt_names`
 
 `[ alt_names ]`
+
 `IP.1 = 123.123.123.123`
