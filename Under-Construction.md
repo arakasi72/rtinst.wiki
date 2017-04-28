@@ -1,0 +1,28 @@
+1. Introduction
+2. Generating a new certificate
+3. Adding additional IP addresses and/or domains
+4. Importing certificate into Chrome
+
+1. Introduction
+For encrypting web traffic the script generates a self signed certificate. The advantages of a self signed certificate is that it is simple and free, with no 3rd party requirement, however it will need to be imported into any browsers you use to access your server.
+
+If you use Chrome and your existing certificate no longer works this is due to changed in Chrome, with how certificates are managed. Changes have been made to the main rtinst.sh script to incorporate these changes. For existing installations, you can rerun the latest version of the main script, or generate a new certificate, by following the instructions in the next section.
+
+2. Generating a new certificate
+You may need to generate a new certificate, if your existing certificate expires (takes 10 years to expire, so unlikely), or other factors like the updates to Chrome v. 58 make it necessary.
+
+Check config file exists:
+`ls /etc/ssl/ruweb.cnf`
+
+If it does not then create it:
+`sudo cp /etc/ssl/openssl.cnf /etc/ssl/ruweb.cnf`
+
+open it for editing:
+`sudo nano /etc/ssl/ruweb.cnf`
+
+and add the following to the end of the file, use your servers IP address:
+`[ v3_ca ]`
+`subjectAltName = @alt_names`
+
+`[ alt_names ]`
+`IP.1 = 123.123.123.123`
