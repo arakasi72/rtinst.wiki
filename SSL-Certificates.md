@@ -60,5 +60,8 @@ Load the rutorrent web page and you will see something like the following, show 
 
 ![](http://i.imgur.com/NNY5MeR.png)
 
-Once you proceed your rutorrent window should open, click shift-ctrl-i and the console will open, select the security tab, and you should see something like this
+Once you proceed your rutorrent window should open, click shift-ctrl-i and the developer tools console will open, select the security tab, and you should see something like this
 ![](http://i.imgur.com/nD9Pg4b.png)
+
+Click on the view certificate button, and select the details tab, you should see something like this
+![](http://i.imgur.com/maeELB1.png)
