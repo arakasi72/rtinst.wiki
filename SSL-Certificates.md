@@ -65,3 +65,5 @@ Once you proceed your rutorrent window should open, click shift-ctrl-i and the d
 
 Click on the view certificate button, and select the details tab, you should see something like this
 ![](http://i.imgur.com/maeELB1.png)
+
+click copy to file, click next and select 
