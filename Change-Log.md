@@ -2,8 +2,6 @@
 
 SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate 
 
-Todo: update wiki with additional info on self signed certificates 
-
 -----------------------------------------------------------------------------
 21/04/17 - Script now works with Ubuntu 17
 
