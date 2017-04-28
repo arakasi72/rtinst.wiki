@@ -85,3 +85,6 @@ Click on import, and select the certificate file we created earlier. Select plac
 Then finish and accept the certificate.
 
 Restart chrome, and you should now be able to load your server web pages, and see the nice green secure lock.
+
+Like this
+![](http://i.imgur.com/miCho2F.png)
