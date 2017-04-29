@@ -24,7 +24,7 @@ If it does not then create it:
 open it for editing: 
 `sudo nano /etc/ssl/ruweb.cnf`
 
-and add the following to the end of the file, use your servers IP address:
+and add the following to the end of the file, substitute in your servers IP address:
 
     [ v3_ca ]
 
