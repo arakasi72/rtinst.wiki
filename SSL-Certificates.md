@@ -10,6 +10,8 @@ For encrypting web traffic the script generates a self signed certificate. The a
 
 If you use Chrome and your existing certificate no longer works this is due to changed in Chrome, with how certificates are managed. Changes have been made to the main rtinst.sh script to incorporate these changes. For existing installations, you can rerun the latest version of the main script, or generate a new certificate, by following the instructions in the next section.
 
+In section 4 there is a guide to importing certificates into Chrome. For other browsers there are plenty of guides online so if you need help, do a search.
+
 ## 2. Generating a new certificate
 You may need to generate a new certificate, if your existing certificate expires (takes 10 years to expire, so unlikely), or other factors like the updates to Chrome v. 58 make it necessary.
 
