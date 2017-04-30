@@ -37,7 +37,7 @@ and add the following to the end of the file, substitute in your servers IP addr
 
 Finally generate the certificate using the following command, substitute in your servers IP address:
 
-`sudo openssl req -x509 -nodes -days 3650 -subj /CN=123.123.123.123 -config /etc/ssl/ruweb.cnf -newkey rsa:2048 -keyout /etc/ssl/ruweb.key -out /etc/ssl/ruweb.crt`
+`sudo openssl req -x509 -nodes -days 3650 -subj /CN=123.123.123.123 -config /etc/ssl/ruweb.cnf -newkey rsa:2048 -keyout /etc/ssl/private/ruweb.key -out /etc/ssl/ruweb.crt`
 
 
 ## 3. Adding additional IP addresses and/or domains
