@@ -1,3 +1,5 @@
+30/04/17 - now when rerunning the script it will not generate new certificates unless the certificate files do not exist, or the config file does not exist or does not contain the server IP address. This means for example if you have added additional IPs and/or domains to the certificate config file, you will not lose these on rerunning the script. Also moved the key file to /etc/ssl/private/ruweb.key
+
 28/04/17 - updated how self signed certificates are generated, following changes in chrome. See here for more info on the changes: https://www.reddit.com/r/sysadmin/comments/677hep/chrome_58_not_supporting_self_signed_certificates
 
 SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate
