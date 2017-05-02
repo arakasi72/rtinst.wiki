@@ -1,5 +1,7 @@
 02/05/17 - Once the user confirms the IP address, it is used to determine the domain if there is one, and this along with the IP address is used when generating the https/ssl certificates
 
+----------------------------------------------------------------------------
+
 30/04/17 - now when rerunning the script it will not generate new certificates unless the certificate files do not exist, or the config file does not exist or does not contain the server IP address. This means for example if you have added additional IPs and/or domains to the certificate config file, you will not lose these on rerunning the script. Also moved the key file to /etc/ssl/private/ruweb.key
 
 nginx and vsftpd now use the same certificates.
