@@ -79,10 +79,18 @@ Sets the unix password, this only applies if a new user is created. It will not 
 ##### -w, --webpass
 Sets the web password for the user. This is the password used by rutorrent, and is not the same as the unix account password
 
-Some examples of how a command might look, if we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log
+
+##### Example Commands
+If we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log
 
     bash rtinst.sh -yl -u horatio -p admiral --webpass trafalgar
 
+In this example we are running using sudo from an existing user but we wish to keep the ssh port at 22 and use the stable version of rutorrent
+
+    sudo bash rtinst.sh --ssh-default --rutorrent-stable
+
+or
+    sudo bash rtinst.sh -tr
 
 #### 3. Admin Scripts
 
