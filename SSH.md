@@ -8,4 +8,12 @@ You can run rtinst.sh using the option _-t_ or _--ssh-default_ to retain port 22
 
     sudo sed -i "/^Port/ c\Port 22" /etc/ssh/sshd_config && sudo service ssh restart
 
+#### Root Login
 
+The script disables root login. This means that you cannot connect using SSH directly with root. You can login as a normal user, and switch to root using the su command, or run individual commands as root using sudo.
+
+Connecting as root is not considered good practice, most applications should not be run as root, and logged in as root, you can inadvertently do a lot of damage to your system. Therefore most users will minimise there time as root, and use sudo rather than logging in as root.
+
+If you wish to be able to connect directly as root you can run the following command, ( change yes to no to deny permission) :
+
+    sudo sed -i '/^PermitRootLogin/ c\PermitRootLogin yes' /etc/ssh/sshd_config && sudo service ssh restart
