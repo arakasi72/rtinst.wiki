@@ -55,7 +55,34 @@ To access that information just use the following command
 
 There are a number of options that can be used when running the script.
 
-##### -d, --dload 
+##### -d, --dload
+Enables http download of content
+
+##### -l, --log
+Enables logging to ~/rtinst.log
+
+##### -t, --ssh-default
+Sets the ssh port to its default 22
+
+##### -r, --rutorrent-stable
+Installs 'stable' rutorrent as opposed to the latest build which is installed as standard by the script
+
+##### -y, --force-yes
+Will automatically accept the IP address as detected, and will automatically skip rtorrent/libtorrent install if an existing installation is detected.
+
+##### -u, --user
+names the user to be primary rtorrent user, can be an existing user or script will create a new user, for example if the user name is sally then the option would be '-u sally'
+
+##### -p, --password
+Sets the unix password, this only applies if a new user is created. It will not change the password of an existing user.
+
+##### -w, --webpass
+Sets the web password for the user. This is the password used by rutorrent, and is not the same as the unix account password
+
+Some examples of how a command might look, if we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log
+
+    bash rtinst.sh -yl -u horatio -p admiral --webpass trafalgar
+
 
 #### 3. Admin Scripts
 
