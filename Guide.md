@@ -55,7 +55,7 @@ To access that information just use the following command
 
 There are a number of options that can be used when running the script.
 
-#####-d, --dload 
+##### -d, --dload 
 
 #### 3. Admin Scripts
 
