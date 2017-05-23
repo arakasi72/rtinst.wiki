@@ -90,6 +90,7 @@ In this example we are running using sudo from an existing user but we wish to k
     sudo bash rtinst.sh --ssh-default --rutorrent-stable
 
 or
+
     sudo bash rtinst.sh -tr
 
 #### 3. Admin Scripts
