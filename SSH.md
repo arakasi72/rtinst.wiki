@@ -6,7 +6,7 @@ The script assigns a random port between 21000 and 29000. The reason for doing t
 
 You can run rtinst.sh using the option _-t_ or _--ssh-default_ to retain port 22 for ssh, but to revert it at another time use the following command, and you can substitute 22 for any port you would rather use:
 
-    sudo sed -i "/^Port/ c\Port 22" /etc/ssh/sshd_config && sudo service ssh restart
+    sudo sed -i "/^Port/ c\Port 22" /etc/ssh/sshd_config
 
 #### Root Login
 
@@ -16,4 +16,12 @@ Connecting as root is not considered good practice, most applications should not
 
 If you wish to be able to connect directly as root you can run the following command, ( change yes to no to deny permission) :
 
-    sudo sed -i '/^PermitRootLogin/ c\PermitRootLogin yes' /etc/ssh/sshd_config && sudo service ssh restart
+    sudo sed -i '/^PermitRootLogin/ c\PermitRootLogin yes' /etc/ssh/sshd_config
+
+#### Restart SSH
+
+After making any changes you will need to restart ssh
+
+    sudo service ssh restart
+
+
