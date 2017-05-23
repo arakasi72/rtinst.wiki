@@ -4,33 +4,38 @@ Also added long form options
 
 For a list of the options look at the main script section in the main guide - https://github.com/arakasi72/rtinst/wiki/Guide#2-main-script
 
-----------------------------------------------------------------------------
+---
 
 02/05/17 - Once the user confirms the IP address, it is used to determine the domain if there is one, and this along with the IP address is used when generating the https/ssl certificates
 
-----------------------------------------------------------------------------
+---
 
 30/04/17 - now when rerunning the script it will not generate new certificates unless the certificate files do not exist, or the config file does not exist or does not contain the server IP address. This means for example if you have added additional IPs and/or domains to the certificate config file, you will not lose these on rerunning the script. Also moved the key file to /etc/ssl/private/ruweb.key
 
 nginx and vsftpd now use the same certificates.
 
-----------------------------------------------------------------------------
+---
+
 28/04/17 - updated how self signed certificates are generated, following changes in chrome. See here for more info on the changes: https://www.reddit.com/r/sysadmin/comments/677hep/chrome_58_not_supporting_self_signed_certificates
 
 SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate
 
 For more info on SSL certificates and how to generate them, and import them into chrome go to the new wiki page: https://github.com/arakasi72/rtinst/wiki/SSL-Certificates 
 
------------------------------------------------------------------------------
+---
+
 21/04/17 - Script now works with Ubuntu 17
 
------------------------------------------------------------------------------
+---
+
 21/04/17 - when configuring ssh, now removes setting for 'PasswordAuthentication' . This is to fix an issue on at least one vps providers where ssh access without a public key was denied.
 
------------------------------------------------------------------------------
+---
+
 31/01/17 - Updated [.rtorrent.rc](https://github.com/arakasi72/rtinst/blob/master/conf/.rtorrent.rc) file. Config remains the same, but updated to latest syntax based upon rakshasa template https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template
 
 rtorrent download folder changed from ~/rtorrent/downloads to ~/rtorrent/download making it consistent with the .rtorrent.rc template
 
------------------------------------------------------------------------------
+---
+
 31/01/17 - Change log started
