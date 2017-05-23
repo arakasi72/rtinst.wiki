@@ -81,7 +81,7 @@ Sets the web password for the user. This is the password used by rutorrent, and 
 
 
 ##### Example Commands
-If we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log
+If we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log.
 
     bash rtinst.sh -yl -u horatio -p admiral --webpass trafalgar
 
