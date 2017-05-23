@@ -43,30 +43,18 @@ or if you run it from a non-root sudo user:
 
 	sudo bash rtinst.sh
 
-If you run it with the -d option it will enable https downloads, and provide web access to your home directory for https downloads:
-
-	bash rtinst.sh -d
-
-if you run it with -l option it will create the rtinst.log file with detailed output. 
-
-	bash rtinst.sh -l
-
-
 The script will assign a random ssh port for security purposes. It will display this on the screen when it has finished running and write it to ~/rtinst.info
-
-if you run it with -t option however it will set the ssh port to the standard 22. 
-
-	bash rtinst.sh -t
 
 **IMPORTANT: NOTE THE NEW SSH PORT AND MAKE SURE YOU CAN SSH INTO YOUR SERVER BEFORE CLOSING THE EXISTING SESSION**
 
 For security the script assigns ftp to a random port number. You will need to use this port number in your ftp client. It will display the port number at the end of the script, and will also write it to ~/rtinst.info
 
-The script assigns a random rutorrent password, to reset it, logged in as the rutorrent user type into the terminal rtpass
-
 To access that information just use the following command
 
 	cat ~/rtinst.info
+
+There are a number of options that can be used when running the script.
+#####-d, --dload 
 
 #### 3. Admin Scripts
 
