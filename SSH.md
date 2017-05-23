@@ -6,7 +6,6 @@ The script assigns a random port between 21000 and 29000. The reason for doing t
 
 You can run rtinst.sh using the option _-t_ or _--ssh-default_ to retain port 22 for ssh, but to revert it at another time use the following command, and you can substitute 22 for any port you would rather use:
 
-`sudo sed -i "/^Port/ c\Port 22" /etc/ssh/sshd_config`
-`sudo service ssh restart`
+    sudo sed -i "/^Port/ c\Port 22" /etc/ssh/sshd_config && sudo service ssh restart
 
 
