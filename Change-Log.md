@@ -1,3 +1,11 @@
+23/05/17 - Updated the options that can be used when running the main script, to give the user more control from the command line, and reduce the required user interaction to zero which may be useful if for example you wanted to run rtinst from another script.
+
+Also added long form options
+
+For a list of the options look at the main script section in the main guide - https://github.com/arakasi72/rtinst/wiki/Guide#2-main-script
+
+----------------------------------------------------------------------------
+
 02/05/17 - Once the user confirms the IP address, it is used to determine the domain if there is one, and this along with the IP address is used when generating the https/ssl certificates
 
 ----------------------------------------------------------------------------
