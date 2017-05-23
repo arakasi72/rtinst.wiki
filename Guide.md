@@ -54,6 +54,7 @@ To access that information just use the following command
 	cat ~/rtinst.info
 
 There are a number of options that can be used when running the script.
+
 #####-d, --dload 
 
 #### 3. Admin Scripts
