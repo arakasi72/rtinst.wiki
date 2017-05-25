@@ -2,7 +2,7 @@
 
 Also added long form options
 
-For a list of the options look at the main script section in the main guide - https://github.com/arakasi72/rtinst/wiki/Guide#2-main-script
+For a list of the options look at the main script section in the main guide - https://github.com/arakasi72/rtinst/wiki/Guide#21-main-script-options
 
 ---
 
