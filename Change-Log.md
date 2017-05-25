@@ -1,6 +1,9 @@
-25/05/17 - If option -y, --force-yes is used and -w, --webpass is not used, the script will generate a random password for rutorrent
+25/05/17 -
+Main Script - If option -y, --force-yes is used and -w, --webpass is not used, the script will generate a random password for rutorrent
 
 Also some under the hood adjustments to make the script more portable
+
+rtadduser script - added use of options for command line control -u -- user, -p --password, -w --webpass, -s --ssh-access, -n --no-ssh
 
 ---
 
