@@ -70,7 +70,7 @@ Sets the ssh port to its default 22
 Installs 'stable' rutorrent as opposed to the latest build which is installed as standard by the script
 
 ##### -y, --force-yes
-Will automatically accept the IP address as detected, and will automatically skip rtorrent/libtorrent install if an existing installation is detected.
+Will automatically accept the IP address as detected, will automatically skip rtorrent/libtorrent install if an existing installation is detected, and will generate a random password for rutorrent, unless -w, --webpass is also used to specify a web password.
 
 ##### -u, --user
 names the user to be primary rtorrent user, can be an existing user or script will create a new user, for example if the user name is sally then the option would be '-u sally'
