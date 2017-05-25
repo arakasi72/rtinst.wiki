@@ -1,3 +1,9 @@
+25/05/17 - If option -y, --force-yes is used and -w, --webpass is not used, the script will generate a random password for rutorrent
+
+Also some under the hood adjustments to make the script more portable
+
+---
+
 23/05/17 - Updated the options that can be used when running the main script, to give the user more control from the command line, and reduce the required user interaction to zero which may be useful if for example you wanted to run rtinst from another script.
 
 Also added long form options
