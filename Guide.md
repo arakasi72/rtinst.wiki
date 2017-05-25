@@ -125,6 +125,8 @@ and enter the information asked for.
 
 ##### 3.2.1 rtadduser options
 
+rtadduser can be run with options to minimise further user interaction. Useful if, for example, you wish to run the command from another script.
+
 ###### -u, --user
 names the user to be added, can be an existing user or script will create a new user, for example if the user name is robert then the option would be '-u robert'
 
