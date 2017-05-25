@@ -123,6 +123,23 @@ To run this:
 	sudo rtadduser
 and enter the information asked for.
 
+##### 3.2.1 rtadduser options
+
+###### -u, --user
+names the user to be added, can be an existing user or script will create a new user, for example if the user name is robert then the option would be '-u robert'
+
+###### -p, --password
+Sets the unix password, this only applies if a new user is created. It will not change the password of an existing user.
+
+###### -w, --webpass
+Sets the web password for the user. This is the password used by rutorrent, and is not the same as the unix account password
+
+###### -s, --ssh-access
+Adds the user to sshuser group giving them ssh access
+
+###### -n, --no-ssh
+Does not add them to the sshuser group, meaning they will not be able to connect via ssh
+
 #### [3.3 rtremove](https://github.com/arakasi72/rtinst/blob/master/scripts/rtremove)
 
 WARNING: This will completely remove a user wiping all their config and data, and removing them from the system.
