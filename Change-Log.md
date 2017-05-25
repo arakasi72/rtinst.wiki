@@ -3,7 +3,9 @@ Main Script - If option -y, --force-yes is used and -w, --webpass is not used, t
 
 Also some under the hood adjustments to make the script more portable
 
-rtadduser script - added use of options for command line control -u -- user, -p --password, -w --webpass, -s --ssh-access, -n --no-ssh
+rtadduser script - added use of options for command line control
+
+For more info see https://github.com/arakasi72/rtinst/wiki/Guide#321-rtadduser-options
 
 ---
 
