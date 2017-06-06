@@ -1,3 +1,9 @@
+06/06/17 - rtadduser script - I know people have had issues with this one in the past, I have fixed some bugs, and this should now work for everyone.
+
+Main Script - Over the last few days I have made some under the hood changes to the main script to tighten up the code. No functional changes.
+
+---
+
 25/05/17 -
 Main Script - If option -y, --force-yes is used and -w, --webpass is not used, the script will generate a random password for rutorrent
 
