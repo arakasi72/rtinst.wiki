@@ -9,6 +9,8 @@ It takes about 10 minutes to run, depending on your server setup.
 
 After you have run the script and everything is working, I suggest a reboot, the script does not automate this reboot, you need to do it manually using the reboot command.
 
+As well as installing the various applications previously mentioned, a suite of scripts, will be available to automate a number of tasks for the user and also for the admin. See sections 3 and 4 of this guide for further details.
+
 ### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/rtinst.sh)
 
 Run the script from root, or if you have a sudo user already set up you can run it from there. If for some reason it is interrupted you can run it again to completion. Running the script multiple times will not cause any problems.
