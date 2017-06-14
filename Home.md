@@ -8,8 +8,8 @@ It has been tested with clean installs of:
 	Ubuntu 15
 	Ubuntu 16
  	Ubuntu 17
-	Debian 7
-	Debian 8
+	Debian 7 "Wheezy"
+	Debian 8 "Jessie"
 
 Services that will be installed and configured are
 
