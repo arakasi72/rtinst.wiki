@@ -3,6 +3,8 @@
 ### 1. Introduction
 Seedbox installation
 
+rtorrent, rutorrent, nginx, vsftpd, and autodl-irssi will be installed and configured.
+
 It takes about 10 minutes to run, depending on your server setup.
 
 After you have run the script and everything is working, I suggest a reboot, the script does not automate this reboot, you need to do it manually using the reboot command.
