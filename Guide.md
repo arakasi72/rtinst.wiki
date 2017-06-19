@@ -11,21 +11,22 @@ After you have run the script and everything is working, I suggest a reboot, the
 
 As well as installing the various applications previously mentioned, a suite of scripts, will be available to automate a number of tasks for the user and also for the admin. See sections 3 and 4 of this guide for further details.
 
+Download and run the setup script:
+
+	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
+        sudo bash rtsetup
+
 ### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/scripts/rtinst)
 
 Run the script from root, or if you have a sudo user already set up you can run it from there. If for some reason it is interrupted you can run it again to completion. Running the script multiple times will not cause any problems.
 
-First download the script:
+To run main script:
 
-	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtinst.sh
-
-and then to run it:
-
-	bash rtinst.sh
+	bash rtinst
 
 or if you run it from a non-root sudo user:
 
-	sudo bash rtinst.sh
+	sudo rtinst
 
 The script will assign a random ssh port for security purposes. It will display this on the screen when it has finished running and write it to ~/rtinst.info
 
@@ -69,15 +70,15 @@ Sets the web password for the user. This is the password used by rutorrent, and 
 #### 2.2 Example Commands
 If we want to create a new user called horatio (unix password will be admiral, and the web password will be trafalgar), with out any further interaction, and we will create a log.
 
-    bash rtinst.sh -yl -u horatio -p admiral --webpass trafalgar
+    rtinst -yl -u horatio -p admiral --webpass trafalgar
 
 In this example we are running using sudo from an existing user but we wish to keep the ssh port at 22 and use the stable version of rutorrent
 
-    sudo bash rtinst.sh --ssh-default --rutorrent-stable
+    sudo rtinst --ssh-default --rutorrent-stable
 
 or
 
-    sudo bash rtinst.sh -tr
+    sudo rtinst -tr
 
 ### 3. Admin Scripts
 
