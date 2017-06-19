@@ -14,7 +14,7 @@ As well as installing the various applications previously mentioned, a suite of 
 Download and run the setup script:
 
 	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
-sudo bash rtsetup
+    sudo bash rtsetup
 
 ### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/scripts/rtinst)
 
