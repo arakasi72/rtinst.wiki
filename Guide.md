@@ -22,7 +22,7 @@ Run the script from root, or if you have a sudo user already set up you can run 
 
 To run main script:
 
-	bash rtinst
+	rtinst
 
 or if you run it from a non-root sudo user:
 
