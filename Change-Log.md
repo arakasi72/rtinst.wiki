@@ -1,3 +1,8 @@
+19/06/17 -
+Changed how rtinst is installed. It now utilises git to install and update rtinst. This is a better solution and offers more flexibility. Check the guide for more info - https://github.com/arakasi72/rtinst/wiki/Guide
+
+---
+
 06/06/17 - rtadduser script - I know people have had issues with this one in the past, I have fixed some bugs, and this should now work for everyone.
 
 Main Script - Over the last few days I have made some under the hood changes to the main script to tighten up the code. No functional changes.
