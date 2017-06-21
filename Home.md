@@ -22,7 +22,7 @@ Services that will be installed and configured are
 	6. webmin (optional see section 3.7 in Guide section)
 
 
-For complete installation guide go to: [Guide](https://github.com/arakasi72/rtinst/wiki/Guide)
+For complete installation guide go to: [Guide](Guide)
 
 For older unssuported OS listed above see the [Older OS Installation Guide](Installing-on-Older-OS)
 
