@@ -8,6 +8,7 @@ To install on Debian 7, Raspbian 7, Ubuntu 12 and Ubuntu 13, use the "rtinst for
     bash rtsetup deb7ubu12
 
 Follow the main guide for instructions on running the scripts, the options available running rtinst are
+
     -d --dload
     -l --log
     -t --ssh-default
