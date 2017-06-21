@@ -5,7 +5,7 @@ Please note that for these releases there will be no further development, and no
 To install on Debian 7, Raspbian 7, Ubuntu 12 and Ubuntu 13, use the "rtinst for Debian 7 and Ubuntu 12" release tagged deb7ubu12:
 
     wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
-    bash rtsetup deb7ubu12
+    sudo bash rtsetup deb7ubu12
 
 Follow the main guide for instructions on running the scripts, the options available running rtinst are:
 
@@ -20,5 +20,5 @@ Follow the main guide for instructions on running the scripts, the options avail
 
 To install the master build at a later date run rtsetup again with no arguments
 
-    rtsetup
+    sudo rtsetup
 
