@@ -24,6 +24,8 @@ Services that will be installed and configured are
 
 For complete installation guide go to: [Guide](https://github.com/arakasi72/rtinst/wiki/Guide)
 
+For older unssuported OS listed above see the [Older OS Installation Guide](Installing-on-Older-OS)
+
 
 -------------------------------------------------------------------------
 
