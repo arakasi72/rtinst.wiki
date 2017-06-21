@@ -6,3 +6,6 @@ To install on Debian 7, Raspbian 7, Ubuntu 12 and Ubuntu 13, use the "rtinst for
 
     wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
     bash rtsetup deb7ubu12
+
+To install the master build at a later date run rtsetup again with no arguments
+    rtsetup
