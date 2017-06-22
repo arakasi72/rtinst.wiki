@@ -15,6 +15,8 @@ In section 4 there is a guide to importing certificates into Chrome. For other b
 ## 2. Generating a new certificate
 You may need to generate a new certificate, if your existing certificate expires (takes 10 years to expire, so unlikely), or other factors like the updates to Chrome v. 58 make it necessary.
 
+You can use the script [rtsslcert](https://github.com/arakasi72/rtinst/wiki/Guide#38-rtsslcert) to generate the certificates or do it manually, by following the following instructions.
+
 Check config file exists: 
 `ls /etc/ssl/ruweb.cnf`
 
