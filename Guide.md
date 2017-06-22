@@ -173,6 +173,8 @@ To run this:
 
 This will generate self signed ssl certificates, used by vsftpd and nginx. Can be run with -d option to cut out user interaction, or with -y which will force the generation of new certificates, even if the script determines they are not necessary. Can include an IP address as an argument or the script will determine the IP address, as well as the DN itself
 
+	sudo rtsslcert
+
 ### 4. User Scripts
 
 The scripts in this section can be run by any user other than root. They cannot be run by root as they are not applicable to root.
