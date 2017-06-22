@@ -1,3 +1,10 @@
+22/06/17
+Removed support for Ubuntu releases earlier than 14 and debian releases earlier than 8 in master build, and created a snapshot release tagged deb7ubu12 so people with these older OS distro's can still use rtinst.
+
+See https://github.com/arakasi72/rtinst/wiki/Installing-on-Older-OS for more info
+
+---
+
 19/06/17 -
 Changed how rtinst is installed. It now utilises git to install and update rtinst. This is a better solution and offers more flexibility. Check the guide for more info - https://github.com/arakasi72/rtinst/wiki/Guide
 
