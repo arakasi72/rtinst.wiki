@@ -1,4 +1,11 @@
 22/06/17
+Added new script [rtsslcert](https://github.com/arakasi72/rtinst/blob/master/scripts/rtsslcert) which generates self signed ssl certificates. It can be run on it's own, and is also called by main script rtinst to generate the certificates needed for the seedbox installation.
+
+See the [entry in the guide for further info](https://github.com/arakasi72/rtinst/wiki/Guide#38-rtsslcert)
+
+---
+
+22/06/17
 Removed support for Ubuntu releases earlier than 14 and debian releases earlier than 8 in master build, and created a snapshot release tagged deb7ubu12 so people with these older OS distro's can still use rtinst.
 
 See https://github.com/arakasi72/rtinst/wiki/Installing-on-Older-OS for more info
