@@ -21,7 +21,7 @@ Then run the script. If you run it with no arguments (or the argument "release" 
 
         sudo bash rtsetup
 
-You can rerun rtsetup if you wish to change the release or branch of rtinst. For example:
+You can rerun rtsetup if you wish to change the release or branch of rtinst. Note you no longer need to explicitly use bash to launch rtsetup, as it has been installed, with all the other rtinst scripts. For example:
 
 Install the master branch build
 
