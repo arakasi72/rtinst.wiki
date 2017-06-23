@@ -18,7 +18,7 @@ Follow the [main guide](https://github.com/arakasi72/rtinst/wiki/Guide) for inst
     -p --password
     -w --webpass
 
-To install the master build at a later date run rtsetup again with no arguments
+To install the master build at a later date run rtsetup again:
 
-    sudo rtsetup
+    sudo rtsetup master
 
