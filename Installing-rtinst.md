@@ -1,4 +1,4 @@
-#### 1.1 Installation of rtinst
+#### 1 Installation of rtinst
 
 Installing rtinst just takes a few seconds. First download the setup script, rtsetup:
 
@@ -24,4 +24,12 @@ Install a specific release
 
         sudo rtsetup v1.00
 
-After the initial install if you run it with no arguments, it will reinstall the existing release
+After the initial install if you run it with no arguments, it will reinstall the existing release.
+
+#### 2 Which release/branch should I use
+
+Generally speaking it is best to use the latest numbered release. They will be stable, you can run rtgetscripts to upgrade to the latest release after the initial install.
+
+You can use the master build. This should be fairly stable, but not as much testing, so occasionally there may be problems. I would strongly advise against using any other branches, as they tend to be unstable, and transient.
+
+Also there are unnumbered releases that address more specific and less typical requirements, such as installing a seedbox on older unsupported OS distributions. For example the release [deb7ubu12](https://github.com/arakasi72/rtinst/releases/tag/deb7ubu12) is used to install on the older Debian 7 and Ubuntu 12 OS's
