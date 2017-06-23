@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installing rtinst](Installing-rtinst)
-* [Main Guide](Guide)
   * [Installing on Older OS](Installing-on-Older-OS)
+* [Main Guide](Guide)
 * [Additional Information]
   * [HTTPS/SSL Certificates](SSL-Certificates)
   * [SSH](SSH)
