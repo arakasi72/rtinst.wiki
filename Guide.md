@@ -11,10 +11,32 @@ After you have run the script and everything is working, I suggest a reboot, the
 
 As well as installing the various applications previously mentioned, a suite of scripts, will be available to automate a number of tasks for the user and also for the admin. See sections 3 and 4 of this guide for further details.
 
-Download and run the setup script:
+#### 1.1 Installation of rtinst
+
+Installing rtinst just takes a few seconds. First download the setup script, rtsetup:
 
 	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
-    sudo bash rtsetup
+
+Then run the script. If you run it with no arguments (or the argument "release" it will install the latest release
+
+        sudo bash rtsetup
+
+You can rerun rtsetup if you wish to change the release or branch of rtinst. For example:
+
+Install the master branch build
+
+         sudo rtsetup master
+
+Install the latest release
+
+        sudo rtsetup release
+
+Install a specific release
+
+        sudo rtsetup v1.00
+
+After the initial install if you run it with no arguments, it will reinstall the existing release
+
 
 ### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/scripts/rtinst)
 
