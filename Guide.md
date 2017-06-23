@@ -13,6 +13,8 @@ As well as installing the various applications previously mentioned, a suite of 
 
 ### [2. Main Script](https://github.com/arakasi72/rtinst/blob/master/scripts/rtinst)
 
+If you haven't already [install rtinst](Installing-rtinst)
+
 Run the script from root, or if you have a sudo user already set up you can run it from there. If for some reason it is interrupted you can run it again to completion. Running the script multiple times will not cause any problems.
 
 To run main script:
