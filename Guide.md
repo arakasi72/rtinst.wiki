@@ -17,7 +17,7 @@ Installing rtinst just takes a few seconds. First download the setup script, rts
 
 	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/rtsetup
 
-Then run the script. If you run it with no arguments (or the argument "release" it will install the latest release
+Then run the script. If you run it with no arguments (or the argument "release" it will install the latest release)
 
         sudo bash rtsetup
 
