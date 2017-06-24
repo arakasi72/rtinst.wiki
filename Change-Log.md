@@ -1,5 +1,7 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.0.1
+
 24/06/17
 Added new script rtversion. This can be run by anyone and returns the currently installed release or branch. If a numbered release is installed, it checks to see if there is a newer release available
 
