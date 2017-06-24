@@ -28,7 +28,7 @@ After the initial install if you run it with no arguments, it will reinstall the
 
 To check which version you are currently using run the script rtversion (available from v1.0.1)
 
-    rtversion
+        rtversion
 
 #### 2 Which release/branch should I use
 
