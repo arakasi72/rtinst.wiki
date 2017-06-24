@@ -26,6 +26,10 @@ Install a specific release
 
 After the initial install if you run it with no arguments, it will reinstall the existing release.
 
+To check which version you are currently using run the script rtversion (available from v1.0.1)
+
+    rtversion
+
 #### 2 Which release/branch should I use
 
 Generally speaking it is best to use the latest numbered release. They will be stable, you can run rtgetscripts to upgrade to the latest release after the initial install.
