@@ -1,3 +1,7 @@
+### v1.00
+
+All the changes listed have now been incorporated into rtinst v1.00
+
 22/06/17
 Added new script [rtsslcert](https://github.com/arakasi72/rtinst/blob/master/scripts/rtsslcert) which generates self signed ssl certificates. It can be run on it's own, and is also called by main script rtinst to generate the certificates needed for the seedbox installation.
 
