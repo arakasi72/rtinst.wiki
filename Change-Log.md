@@ -13,7 +13,7 @@ See https://github.com/arakasi72/rtinst/wiki/Installing-on-Older-OS for more inf
 ---
 
 19/06/17 -
-Changed how rtinst is installed. It now utilises git to install and update rtinst. This is a better solution and offers more flexibility. Check the guide for more info - https://github.com/arakasi72/rtinst/wiki/Guide
+Changed how rtinst is installed. It now utilises git to install and update rtinst. This is a better solution and offers more flexibility. Check the guide for more info - https://github.com/arakasi72/rtinst/wiki/Installing-rtinst
 
 ---
 
