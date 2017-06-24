@@ -1,3 +1,10 @@
+**NOTE: Changes below here, and above the latest release number have been made in the master build**
+
+24/06/17
+Added new script rtversion. This can be run by anyone and returns the currently installed release or branch. If a numbered release is installed, it checks to see if there is a newer release available
+
+---
+
 ### v1.00
 
 All the changes listed below have been incorporated into rtinst v1.00
