@@ -2,7 +2,9 @@
 
 25/06/17
 main script now uses rtupdate to install xmlrpc, libtorrent, rtorrent, the latest releases available.
-rtupdate fetches a list of the the 6 latest versions, to select from when upgrading/downgrading rtorrent 
+rtupdate fetches a list of the the 6 latest versions, to select from when upgrading/downgrading rtorrent
+
+Stable version of rutorrent now set to RuTorrent-v3.8
 
 ---
 
