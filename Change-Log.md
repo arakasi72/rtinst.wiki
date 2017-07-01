@@ -18,6 +18,7 @@ various bug fixes and code improvements
 ### v1.0.1
 
 24/06/17
+
 Added new script rtversion. This can be run by anyone and returns the currently installed release or branch. If a numbered release is installed, it checks to see if there is a newer release available
 
 ---
@@ -27,6 +28,7 @@ Added new script rtversion. This can be run by anyone and returns the currently 
 All the changes listed below have been incorporated into rtinst v1.00
 
 22/06/17
+
 Added new script [rtsslcert](https://github.com/arakasi72/rtinst/blob/master/scripts/rtsslcert) which generates self signed ssl certificates. It can be run on it's own, and is also called by main script rtinst to generate the certificates needed for the seedbox installation.
 
 See the [entry in the guide for further info](https://github.com/arakasi72/rtinst/wiki/Guide#38-rtsslcert)
@@ -34,6 +36,7 @@ See the [entry in the guide for further info](https://github.com/arakasi72/rtins
 ---
 
 22/06/17
+
 Removed support for Ubuntu releases earlier than 14 and debian releases earlier than 8 in master build, and created a snapshot release tagged deb7ubu12 so people with these older OS distro's can still use rtinst.
 
 See https://github.com/arakasi72/rtinst/wiki/Installing-on-Older-OS for more info
@@ -45,13 +48,16 @@ Changed how rtinst is installed. It now utilises git to install and update rtins
 
 ---
 
-06/06/17 - rtadduser script - I know people have had issues with this one in the past, I have fixed some bugs, and this should now work for everyone.
+06/06/17
+
+rtadduser script - I know people have had issues with this one in the past, I have fixed some bugs, and this should now work for everyone.
 
 Main Script - Over the last few days I have made some under the hood changes to the main script to tighten up the code. No functional changes.
 
 ---
 
-25/05/17 -
+25/05/17
+
 Main Script - If option -y, --force-yes is used and -w, --webpass is not used, the script will generate a random password for rutorrent
 
 Also some under the hood adjustments to make the script more portable
@@ -62,7 +68,9 @@ For more info see https://github.com/arakasi72/rtinst/wiki/Guide#321-rtadduser-o
 
 ---
 
-23/05/17 - Updated the options that can be used when running the main script, to give the user more control from the command line, and reduce the required user interaction to zero which may be useful if for example you wanted to run rtinst from another script.
+23/05/17
+
+Updated the options that can be used when running the main script, to give the user more control from the command line, and reduce the required user interaction to zero which may be useful if for example you wanted to run rtinst from another script.
 
 Also added long form options
 
@@ -70,17 +78,23 @@ For a list of the options look at the main script section in the main guide - ht
 
 ---
 
-02/05/17 - Once the user confirms the IP address, it is used to determine the domain if there is one, and this along with the IP address is used when generating the https/ssl certificates
+02/05/17
+
+Once the user confirms the IP address, it is used to determine the domain if there is one, and this along with the IP address is used when generating the https/ssl certificates
 
 ---
 
-30/04/17 - now when rerunning the script it will not generate new certificates unless the certificate files do not exist, or the config file does not exist or does not contain the server IP address. This means for example if you have added additional IPs and/or domains to the certificate config file, you will not lose these on rerunning the script. Also moved the key file to /etc/ssl/private/ruweb.key
+30/04/17
+
+now when rerunning the script it will not generate new certificates unless the certificate files do not exist, or the config file does not exist or does not contain the server IP address. This means for example if you have added additional IPs and/or domains to the certificate config file, you will not lose these on rerunning the script. Also moved the key file to /etc/ssl/private/ruweb.key
 
 nginx and vsftpd now use the same certificates.
 
 ---
 
-28/04/17 - updated how self signed certificates are generated, following changes in chrome. See here for more info on the changes: https://www.reddit.com/r/sysadmin/comments/677hep/chrome_58_not_supporting_self_signed_certificates
+28/04/17
+
+updated how self signed certificates are generated, following changes in chrome. See here for more info on the changes: https://www.reddit.com/r/sysadmin/comments/677hep/chrome_58_not_supporting_self_signed_certificates
 
 SAN is now defined as per the IP address of the server. Should be more robust, and will be easier to add additional IP, or domains, to the certificate
 
@@ -88,18 +102,26 @@ For more info on SSL certificates and how to generate them, and import them into
 
 ---
 
-21/04/17 - Script now works with Ubuntu 17
+21/04/17
+
+Script now works with Ubuntu 17
 
 ---
 
-21/04/17 - when configuring ssh, now removes setting for 'PasswordAuthentication' . This is to fix an issue on at least one vps providers where ssh access without a public key was denied.
+21/04/17
+
+when configuring ssh, now removes setting for 'PasswordAuthentication' . This is to fix an issue on at least one vps providers where ssh access without a public key was denied.
 
 ---
 
-31/01/17 - Updated [.rtorrent.rc](https://github.com/arakasi72/rtinst/blob/master/conf/.rtorrent.rc) file. Config remains the same, but updated to latest syntax based upon rakshasa template https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template
+31/01/17
+
+Updated [.rtorrent.rc](https://github.com/arakasi72/rtinst/blob/master/conf/.rtorrent.rc) file. Config remains the same, but updated to latest syntax based upon rakshasa template https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template
 
 rtorrent download folder changed from ~/rtorrent/downloads to ~/rtorrent/download making it consistent with the .rtorrent.rc template
 
 ---
 
-31/01/17 - Change log started
+31/01/17
+
+Change log started
