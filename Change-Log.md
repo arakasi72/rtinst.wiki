@@ -8,6 +8,8 @@ rtinst and rtupdate perform checks on remote file repositories, and if repositor
 
 Stable version of rutorrent now set to RuTorrent-v3.8
 
+rtversion now returns versions installed and available for rtorrent and rutorrent in addition to rtinst
+
 various bug fixes and code improvements
 
 ---
