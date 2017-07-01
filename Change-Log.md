@@ -1,6 +1,7 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
-25/06/17
+01/07/17
+
 main script now uses rtupdate to install xmlrpc, libtorrent, rtorrent, the latest releases available.
 rtupdate fetches a list of the the 6 latest versions, to select from when upgrading/downgrading rtorrent
 
