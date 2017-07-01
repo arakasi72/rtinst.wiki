@@ -8,6 +8,8 @@ rtversion now returns versions installed and available for rtorrent and rutorren
 
 various bug fixes and code improvements
 
+---
+
 ### v1.1
 
 26/06/17
