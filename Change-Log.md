@@ -2,16 +2,20 @@
 
 01/07/17
 
-main script now uses rtupdate to install xmlrpc, libtorrent, rtorrent, the latest releases available.
-rtupdate fetches a list of the the 6 latest versions, to select from when upgrading/downgrading rtorrent
-
 rtinst and rtupdate perform checks on remote file repositories, and if repositories are not available skip parts of the install or terminate the script depending on how critical the repository is
-
-Stable version of rutorrent now set to RuTorrent-v3.8
 
 rtversion now returns versions installed and available for rtorrent and rutorrent in addition to rtinst
 
 various bug fixes and code improvements
+
+### v1.1
+
+26/06/17
+
+Stable version of rutorrent now set to RuTorrent-v3.8
+
+main script now uses rtupdate to install xmlrpc, libtorrent, rtorrent, the latest releases available.
+rtupdate fetches a list of the the 6 latest versions, to select from when upgrading/downgrading rtorrent
 
 ---
 
