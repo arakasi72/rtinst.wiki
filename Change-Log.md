@@ -4,6 +4,8 @@
 
 rtinst and rtupdate perform checks on remote file repositories, and if repositories are not available skip parts of the install or terminate the script depending on how critical the repository is
 
+Improved the summary of information provided at the end of the script run and written to rtinst.info
+
 rtversion now returns versions installed and available for rtorrent and rutorrent in addition to rtinst
 
 various bug fixes and code improvements
