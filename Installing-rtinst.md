@@ -36,6 +36,8 @@ To check which version you are currently using run the script rtversion (availab
 
 Generally speaking it is best to use the latest numbered release. They will be stable, you can run rtgetscripts to upgrade to the latest release. as they come available.
 
+This is what I use on my live server.
+
 ##### 2.2 Master Branch
 
 You can use the master build. This should be fairly stable, but not as much testing, so occasionally there may be issues, but these will also be fixed fairly quickly. I would strongly advise against using any other branches, as they tend to be unstable, and transient.
