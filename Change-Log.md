@@ -1,6 +1,6 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
-01/07/17
+02/07/17
 
 rtinst and rtupdate perform checks on remote file repositories, and if repositories are not available skip parts of the install or terminate the script depending on how critical the repository is
 
