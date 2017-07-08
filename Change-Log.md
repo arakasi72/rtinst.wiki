@@ -1,5 +1,9 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+When running rtinst or rtadduser, if a new web password is not specified, and there is an existing password, it will use the existing password, if there is no existing password, then a user input, or random generated one will be used. 
+
+### v1.2
+
 02/07/17
 
 rtinst and rtupdate perform checks on remote file repositories, and if repositories are not available skip parts of the install or terminate the script depending on how critical the repository is
