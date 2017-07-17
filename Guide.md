@@ -122,7 +122,7 @@ Sets the web password for the user. This is the password used by rutorrent, and 
 Adds the user to sshuser group giving them ssh access
 
 ###### -n, --no-ssh
-Does not add them to the sshuser group, meaning they will not be able to connect via ssh
+Does not add them to the sshuser group, meaning they will not be able to connect via ssh. Note: If they are an existing user belonging to the sshuser group, this option will not remove them from that group
 
 #### [3.3 rtremove](https://github.com/arakasi72/rtinst/blob/master/scripts/rtremove)
 
