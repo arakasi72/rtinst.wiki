@@ -1,6 +1,10 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
-When running rtinst or rtadduser, if a new web password is not specified, and there is an existing password, it will use the existing password, if there is no existing password, then a user input, or random generated one will be used. 
+When running rtinst or rtadduser, if a new web password is not specified, and there is an existing password, it will use the existing password, if there is no existing password, then a user input, or random generated one will be used.
+
+If there is an existing rutorrent installation, rtinst will check for additional users, if detected it will ask if they should be added, or add them automatically if the -y option is used.
+
+For OS using php7 the package  php7.0-mbstring will now be installed
 
 ### v1.2
 
