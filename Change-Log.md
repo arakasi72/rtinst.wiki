@@ -2,6 +2,13 @@
 
 ### v1.3
 
+01/08/17
+
+Forces Ubuntu 14 to use stable rutorrent release only, due to issues with the master build of rutorrent with Ubuntu 14
+
+
+### v1.3
+
 18/07/17
 
 
