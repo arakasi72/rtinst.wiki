@@ -16,7 +16,7 @@ Install the master branch build
 
          sudo rtsetup master
 
-Install the latest release
+Install the latest release (no argument needed if it is a fresh install)
 
         sudo rtsetup release
 
@@ -24,7 +24,7 @@ Install a specific release
 
         sudo rtsetup v1.00
 
-After the initial install if you run it with no arguments, it will reinstall the existing release.
+After the initial install if you run it with no arguments, it will update to the latest version of the branch, or the latest numbered release
 
 To check which version you are currently using run the script rtversion (available from v1.0.1)
 
