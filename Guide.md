@@ -49,7 +49,10 @@ Enables logging to ~/rtinst.log
 Sets the ssh port to its default 22
 
 ##### -r, --rutorrent-stable
-Installs 'stable' rutorrent as opposed to the latest build which is installed as standard by the script
+Installs 'stable' rutorrent as opposed to the latest master build
+
+##### -m, --rutorrent-master
+Installs the latest master build of rutorrent as opposed to latest 'stable' release
 
 ##### -y, --force-yes
 Will automatically accept the IP address as detected, will automatically skip rtorrent/libtorrent install if an existing installation is detected, and will generate a random password for rutorrent, unless -w, --webpass is also used to specify a web password.
@@ -69,32 +72,29 @@ If we want to create a new user called horatio (unix password will be admiral, a
 
     rtinst -yl -u horatio -p admiral --webpass trafalgar
 
-In this example we are running using sudo from an existing user but we wish to keep the ssh port at 22 and use the stable version of rutorrent
+In this example we are running using sudo from an existing user but we wish to keep the ssh port at 22 and use the latest master build version of rutorrent
 
-    sudo rtinst --ssh-default --rutorrent-stable
+    sudo rtinst --ssh-default --rutorrent-master
 
 or
 
-    sudo rtinst -tr
+    sudo rtinst -tm
 
 ### 3. Admin Scripts
 
 A number of additional scripts will be installed that carry out a variety of useful functions. These will be installed by the main script. So you don't need to remember all the script names you can run rtadmin which will, present a menu to launch the other scripts listed in this section. 
 
 	sudo rtadmin
-
-If you get an error run the following, you will only need to this once, and subsequently the prior command will work
-
-	wget --no-check-certificate https://raw.githubusercontent.com/arakasi72/rtinst/master/scripts/rtgetscripts
-	sudo bash rtgetscripts
 	
 All the scripts are downloaded to /usr/local/bin
 
-#### [3.1 rtgetscripts](https://github.com/arakasi72/rtinst/blob/master/scripts/rtgetscripts)
+#### [3.1 rtsetup](https://github.com/arakasi72/rtinst/blob/master/scripts/rtgetscripts)
 
-This will install update all the rtinst scripts making sure you have the latest versions:
+This will install or update all the rtinst scripts making sure you have the latest versions:
 
-	sudo rtgetscripts
+	sudo rtsetup
+
+NOTE: Prior to rtinst v1.4 this was done by rtgetscripts
 
 
 #### [3.2 rtadduser](https://github.com/arakasi72/rtinst/blob/master/scripts/rtadduser)
