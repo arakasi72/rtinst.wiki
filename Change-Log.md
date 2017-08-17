@@ -8,7 +8,7 @@ rtgetscripts functionality merged into rtsetup, which is now used to both instal
 
 rutorrent released version now installed as standard rather than the master build. You can run the script with the option -m --rutorrent-master to install the latest master build, or use rutupgrade to upgrade to the latest master build
 
-### v1.3
+### v1.3.1
 
 01/08/17
 
