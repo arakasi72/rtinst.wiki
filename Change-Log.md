@@ -1,5 +1,11 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+17/08/17
+
+rtgetscripts functionality merged into rtsetup, which is now used to both install and update rtinst.
+
+rutorrent released version now installed as standard rather than the master build. You can run the script with the option -m --rutorrent-master to install the latest master build, or use rutupgrade to upgrade to the latest master build
+
 ### v1.3
 
 01/08/17
