@@ -1,5 +1,7 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.4
+
 17/08/17
 
 rtgetscripts functionality merged into rtsetup, which is now used to both install and update rtinst.
