@@ -18,7 +18,3 @@ Follow the [main guide](https://github.com/arakasi72/rtinst/wiki/Guide) for inst
     -p --password
     -w --webpass
 
-To install the most recent release at a later date run rtsetup again, using the argument "release":
-
-    sudo rtsetup release
-
