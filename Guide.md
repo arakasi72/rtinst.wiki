@@ -49,10 +49,10 @@ Enables logging to ~/rtinst.log
 Sets the ssh port to its default 22
 
 ##### -r, --rutorrent-stable
-Installs 'stable' rutorrent as opposed to the latest master build
+Installs 'stable' rutorrent as opposed to the latest master build, this is default setting, from rtinst v1.4
 
 ##### -m, --rutorrent-master
-Installs the latest master build of rutorrent as opposed to latest 'stable' release
+Installs the latest master build of rutorrent as opposed to latest 'stable' release, this is the default setting prior to rtinst v1.4, and this option is only available from v1.4
 
 ##### -y, --force-yes
 Will automatically accept the IP address as detected, will automatically skip rtorrent/libtorrent install if an existing installation is detected, and will generate a random password for rutorrent, unless -w, --webpass is also used to specify a web password.
