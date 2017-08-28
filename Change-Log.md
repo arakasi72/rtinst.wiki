@@ -1,5 +1,11 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.4.1
+
+17/08/17
+
+Fixed an issue when running main script logged in as root, and using the sudo command, where it would not prompt for a user to create/use.
+
 ### v1.4
 
 17/08/17
