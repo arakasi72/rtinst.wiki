@@ -1,5 +1,7 @@
 Seedbox installation
 
+rtinst is a seedbox installation script, with additional scripts to help manage the installation. The main installation script has been designed to be as simple to use as possible, with the minimum user interaction.
+
 It has been tested with clean installs of: 
 
 	Ubuntu 12 (unsupported)
