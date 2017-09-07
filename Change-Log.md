@@ -63,11 +63,7 @@ rtupdate fetches a list of the the 6 latest versions, to select from when upgrad
 
 Added new script rtversion. This can be run by anyone and returns the currently installed release or branch. If a numbered release is installed, it checks to see if there is a newer release available
 
----
-
-### v1.0
-
-All the changes listed below have been incorporated into rtinst v1.00
+All the changes listed below have been incorporated into rtinst v1.0.1
 
 22/06/17
 
