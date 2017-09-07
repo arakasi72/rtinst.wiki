@@ -65,7 +65,7 @@ Added new script rtversion. This can be run by anyone and returns the currently 
 
 ---
 
-### v1.00
+### v1.0
 
 All the changes listed below have been incorporated into rtinst v1.00
 
