@@ -2,11 +2,9 @@
 
 08/09/17
 
-rtinst - dynamically gets latest rutorrent release for installation
+rtinst - dynamically gets latest rutorrent release for installation and no longer stops ubu14 users from using the rutorrent master build
 
-rutupgrade - dynamically gets latest rutorrent release, and offers choice between installing that release or the latest master build
-
-rutupgrade - added options to bypass user interaction, see guide for details 
+rutupgrade - dynamically gets latest rutorrent release, and offers choice between installing that release or the latest master build abd added options to bypass user interaction, see guide for details 
 
 rtupdate - compiling rtorrent and libtorrent now uses single thread, which actually provided better performance on low end systems
 
