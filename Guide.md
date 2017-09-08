@@ -155,6 +155,17 @@ This script can upgrade, (or downgrade), the libtorrent/rtorrent version install
 
 This script upgrades Rutorrent. It retains all your config and settings, as well as providing a rollback capability.
 
+From rtinst v1.5 otpions available to skip user interaction:
+
+##### -y, --force-yes
+ skips user interaction if used with no other options will install latest rutorrent stable release
+
+##### -m, --rutorrent-master
+ will install the master build of rutorrent
+
+##### -o, --restore-old
+ if available will restore the backup of rutorrent
+
 To run this:
 
 	sudo rutupgrade
