@@ -1,5 +1,17 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+08/09/17
+
+rtinst - dynamically gets latest rutorrent release for installation
+
+rutupgrade - dynamically gets latest rutorrent release, and offers choice between installing that release or the latest master build
+
+rutupgrade - added options to bypass user interaction, see guide for details 
+
+rtupdate - compiling rtorrent and libtorrent now uses single thread, which actually provided better performance on low end systems
+
+
+
 ### v1.4.1
 
 17/08/17
