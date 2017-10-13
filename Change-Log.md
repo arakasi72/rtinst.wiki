@@ -1,5 +1,13 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.5.1
+
+13/10/17
+
+Fixed an issue with autodl-irssi not loading properly
+
+### v1.5
+
 08/09/17
 
 rtinst - dynamically gets latest rutorrent release for installation and no longer stops ubu14 users from using the rutorrent master build
