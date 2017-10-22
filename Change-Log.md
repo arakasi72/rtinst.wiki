@@ -1,5 +1,21 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.5.3
+
+22/10/17
+
+Now works with fresh Ubuntu 17.10 installs.
+
+Note that as with Debian 9 Ubuntu 17.10 only works with the latest unreleased version of libtorrent/rtorrent
+
+### v1.5.2
+
+21/10/17
+
+if upgrading to Ubuntu 17.10 rtinst can be run to get rtorrent/rutorrent working again.
+
+Note: Still an issue installing on fresh Ubuntu 17.10 system.
+
 ### v1.5.1
 
 13/10/17
