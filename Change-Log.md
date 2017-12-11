@@ -1,5 +1,11 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.5.4
+
+11/12/17
+
+Fix for the issue https://github.com/arakasi72/rtinst/issues/243 regarding problem with one of the debian mirrors missing a trailing slash
+
 ### v1.5.3
 
 22/10/17
