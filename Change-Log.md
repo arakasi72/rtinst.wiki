@@ -1,5 +1,11 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.5.5
+
+15/01/18
+
+Applied change in v1.5.4 more generically so should fix this issue in all mirrors where it occurs.
+
 ### v1.5.4
 
 11/12/17
