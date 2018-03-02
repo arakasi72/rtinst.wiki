@@ -1,5 +1,17 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.5.7
+
+02/03/18
+
+Using xmlrpc mirror site.
+
+### v1.5.6
+
+25/02/18
+
+Minor fixes.
+
 ### v1.5.5
 
 15/01/18
