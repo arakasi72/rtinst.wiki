@@ -5,6 +5,7 @@
 06/03/18
 
 Now uses mirror site for xmlrpc if main site is unavailable.
+
 Changes how rar/unrar is installed, should now work for people who were having issues.
 
 ### v1.5.7
