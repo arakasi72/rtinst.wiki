@@ -1,5 +1,12 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.6
+
+06/03/18
+
+Now uses mirror site for xmlrpc if main site is unavailable.
+Changes how rar/unrar is installed, should now work for people who were having issues.
+
 ### v1.5.7
 
 02/03/18
