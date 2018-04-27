@@ -1,5 +1,13 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.7
+
+27/04/18
+
+Supports Ubuntu 18.04 LTS
+
+Additional minor fixes and improvements
+
 ### v1.6
 
 06/03/18
