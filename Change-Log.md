@@ -1,5 +1,41 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.7.5
+
+11/05/19
+
+Detects multiple IP addresses and lets user choose.
+
+Now configures rtorrent with IPv6 support
+
+### v1.7.4
+
+10/04/19
+
+Updated rutorrent config files for rutorrent 3.9
+
+### v1.7.3
+
+15/08/18
+
+Use xmlrpc advanced as stable has debug issue flooding rtorrent with debug messages
+
+### v1.7.2
+
+28/06/18
+
+rtorrent 0.9.7 now installed as default
+
+Now shuts down apt-daily.service before using apt, which may have caused issues with upgrading and installing packages.
+
+### v1.7.1
+
+8/06/18
+
+Set lib/rtorrent version to install as 0.13.6/0.9.6 as I think there may still be issues with 0.13.7/0.9.7. You can use rtupdate to update to 0.9.7 on OS that support it.
+
+Other minor fixes
+
 ### v1.7
 
 27/04/18
