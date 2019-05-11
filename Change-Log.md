@@ -30,7 +30,7 @@ Now shuts down apt-daily.service before using apt, which may have caused issues 
 
 ### v1.7.1
 
-8/06/18
+08/06/18
 
 Set lib/rtorrent version to install as 0.13.6/0.9.6 as I think there may still be issues with 0.13.7/0.9.7. You can use rtupdate to update to 0.9.7 on OS that support it.
 
