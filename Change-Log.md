@@ -5,6 +5,16 @@
 
 Supports Debian 10
 
+### v1.7.7
+03/06/19
+
+added back in ipv6, and set default rtorrent to 0.9.6. On Ubuntu 18 and Debian 9 and later rtorrent 0.9.7 will be installed
+
+### v1.7.6
+02/06/19
+
+Rolled back change enabling ipv6 when configuring rtorrent
+
 ### v1.7.5
 
 11/05/19
