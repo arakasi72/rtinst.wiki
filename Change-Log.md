@@ -1,6 +1,6 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
-### v1.7.5
+### v1.7.8
 10/07/19
 
 Supports Debian 10
