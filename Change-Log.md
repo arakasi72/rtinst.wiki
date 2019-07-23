@@ -1,5 +1,12 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.7.9
+10/07/23
+
+For Debian 9 and later, and Ubuntu 18 and later installs libtorrent 0.13.8/rtorren 0.9.8 only
+
+For older OS installs 0.13.6/0.9.6 run rtupdate to update to more recent version.
+
 ### v1.7.8
 10/07/19
 
