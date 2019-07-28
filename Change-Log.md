@@ -1,5 +1,12 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.7.12
+10/07/28
+
+Removed support for older OS now supports Ubuntu 16+ and Debian 9+
+
+Tested on Ubuntu 19
+
 ### v1.7.11
 10/07/24
 
