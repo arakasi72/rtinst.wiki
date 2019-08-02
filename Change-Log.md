@@ -1,5 +1,17 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
+### v1.8.1
+02/08/28
+
+Minor bug fixes
+
+### v1.8
+02/08/28
+
+Installs Lets Encrypt certificates
+
+Minor bug fixes
+
 ### v1.7.12
 10/07/28
 
