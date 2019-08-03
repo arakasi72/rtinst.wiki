@@ -2,6 +2,6 @@
 * [Installing rtinst](Installing-rtinst)
   * [Installing on Older OS](Installing-on-Older-OS)
 * [Main Guide](Guide)
-  * [HTTPS/SSL Certificates](SSL-Certificates)
+  * [HTTPS/Self Signed SSL Certificates](SSL-Certificates)
   * [SSH](SSH)
 * [Change Log](Change-Log)
