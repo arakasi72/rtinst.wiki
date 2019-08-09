@@ -7,38 +7,30 @@ Now validates unix user name - must start with a lowercase and then only lowerca
 Some other minor fixes
 
 ### v1.8.1
-02/08/28
+02/08/19
 
 Minor bug fixes
 
 ### v1.8
-02/08/28
+02/08/19
 
 Installs Lets Encrypt certificates
 
 Minor bug fixes
 
 ### v1.7.12
-10/07/28
+10/07/19
 
 Removed support for older OS now supports Ubuntu 16+ and Debian 9+
 
 Tested on Ubuntu 19
 
-### v1.7.11
-10/07/24
-
-Minor Fix
-
-### v1.7.10
-10/07/24
-
-Minor Fix
+Minor fixes
 
 ### v1.7.9
-10/07/23
+10/07/19
 
-For Debian 9 and later, and Ubuntu 18 and later installs libtorrent 0.13.8/rtorren 0.9.8 only
+For Debian 9 and later, and Ubuntu 18 and later installs libtorrent 0.13.8/rtorrent 0.9.8 only
 
 For older OS installs 0.13.6/0.9.6 run rtupdate to update to more recent version.
 
