@@ -1,6 +1,7 @@
 **NOTE: Changes below here, and above the latest release number have been made in the master build**
 
 ### v1.8.4
+08/08/
 Now validates unix user name - must start with a lowercase and then only lowercase, numbers, dash, and underscore. Name length must be between 3 and 32 characters
 
 Some other minor fixes
