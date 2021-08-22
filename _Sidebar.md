@@ -1,6 +1,5 @@
 * [Home](Home)
 * [Installing rtinst](Installing-rtinst)
 * [Main Guide](Guide)
-  * [Self-signed HTTPS/SSL Certificates](SSL-Certificates)
   * [SSH](SSH)
 * [Change Log](Change-Log)
